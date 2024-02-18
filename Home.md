@@ -1,5 +1,5 @@
 # __Laboratorio de redes y comunicación__
-### Elementos de la red
+### 1. Elementos de la red
 * Laptop
 * Router
 * Modem
