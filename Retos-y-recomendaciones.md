@@ -1,5 +1,3 @@
-# __Retos y recomendaciones__
-
 Durante el desarrollo del laboratorio se enfrento a distintos retos debido a la inexperiencia y primer encuentro con el Software de Packet Tracer. Principalmente lo siguiente:
 
 * __Manejo de IP's estáticas__
