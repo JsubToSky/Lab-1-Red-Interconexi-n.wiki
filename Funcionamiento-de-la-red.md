@@ -1,1 +1,1 @@
-bbbbbbbbbbb
+Una vez que la red ya se encuentre configurada y conectada, se podrá hacer uso de la misma para que desde el buscador de cualquier dispositivo en la red de area local de Anita pueda acceder a la página guardada en el servidor de Netflix. Para acceder al buscador, solo es necesario seleccionar el dispostivo entrar en la pestaña que dice Desktop, desde allí aparecen varias aplicaciones, dentro de la cúal se enucentra la de Web Browser
