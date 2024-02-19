@@ -15,11 +15,11 @@ Para agregar los dispositivos de la red se pueden seguir las siguientes rutas de
 * __Network Devices > Wireless__
     * Router (WRT300N)
 
+
+Para configurar cada uno de los ateriores dispositivos se deben seguir los siguientes pasos y rutas al seleccionar cada elemento dentro del programa.
 ***
 
 ### __Servidor de Netflix__
-
-Para configurar el servidor de netflix se deben seguir los siguientes pasos y rutas cuando se selecciona el servidor en el programa:
 
 * __Desktop > IP configuration__
     * Seleccionar: _"Static"_
