@@ -6,5 +6,5 @@ Teniendo en cuenta el contexto presentado en clase, los temas vistos hasta el mo
 
 * __Entregables:__
 
-    * Presentar y sustentar el funcionamiento de su solución planteada al reto propuesto en Cisco Packet Tracer por medio de un video.
+    * Presentar y sustentar el funcionamiento de su solución planteada al reto propuesto en Cisco Packet Tracer por medio de un [video](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki#7-video).
     * Elaborar una documentación en una Wiki, donde se documente todo el desarrollo de su solución (elementos de red, tipos de redes, topologías, arquitecturas, servicios, modelos, protocolos, etc.).
