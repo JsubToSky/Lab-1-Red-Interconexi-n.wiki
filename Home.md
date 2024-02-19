@@ -1,4 +1,4 @@
-#__Laboratorio de redes y comunicación__
+# __Laboratorio de redes y comunicación__
 ### 1. [Contexto](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Contexto#contexto)
 ### 2. [Planteamiento solución](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Planteamiento-soluci%C3%B3n)
 ### 3. [Montaje de la red](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Montaje-de-la-red)
