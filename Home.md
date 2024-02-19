@@ -32,7 +32,7 @@ Video resumen del laboratorio: [Video_Lab_1](https://youtube.com)
 ***
 ## Referencias
 
->[1] Cisco Networking Academy. (2019). _"Packet Tracer – Create a Simple Network Using Packet Tracer"_. [PDF]. [2.1.1.5 Packet Tracer - Create a Simple Network Using Packet Tracer.pdf](https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/473013/1/2-1-1-5-pt-create-a-simple-network-using-packet-tracer) (accessed Feb. 11, 2024). 
+>[1] Cisco Networking Academy. (2019). _"Packet Tracer – Create a Simple Network Using Packet Tracer"_. [PDF]. [2.1.1.5 Packet Tracer - Create a Simple Network Using Packet Tracer.pdf].(https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/473013/1/2-1-1-5-pt-create-a-simple-network-using-packet-tracer) (accessed Feb. 11, 2024). 
 
 >[2] Cisco Packet Tracer Tutorial. (2017). _“DNS and web server using cisco packet tracer”_. YouTube [Video]. <https://www.youtube.com/watch?v=JA8t_IEXcHc>. (accessed Feb. 12, 2024).
 
