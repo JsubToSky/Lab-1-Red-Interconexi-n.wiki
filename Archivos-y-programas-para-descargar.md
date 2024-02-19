@@ -1,1 +1,2 @@
-# __Archivos para descargar__
+## __Programa__
+Para poder desarrollar este laboratorio es necesario tener instalado en el equipo el software de Cisco Packet Tracer, y para ellos es necesario crear una cuenta en [Cisco Networking Academy](https://www.netacad.com/es/courses/packet-tracer) para luego descargar la última versión del programa. Una vez que este se encuentre instalado, se podrá llevar a cabo esta práctica de laboratorio.
