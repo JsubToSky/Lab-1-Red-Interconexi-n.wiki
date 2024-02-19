@@ -4,7 +4,7 @@ Una vez que la red ya se encuentre configurada y conectada, se podrá hacer uso 
 [IMG]
 
 ## 2.
-Despues de entrar al navegador Anita, o cualquiera de sus familiares deben ingresar a la dirección web de netflix.com
+Después de entrar al navegador Anita, o cualquiera de sus familiares deben ingresar a la dirección web de netflix.com, aquí serán redirigiros al servidor de Bogotá y podrán acceder al contenido. A continuación la Familia Gonzales podrá navegar por el HTML interactivo del servidor y acceder a distintos perfiles y películas en oferta.
 
 <img src="https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/raw/main/img%20wiki/blank.jpeg" alt="BLANK" width="300" height="200">
 <img src="https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/raw/main/img%20wiki/main.jpeg" alt="MAIN" width="300" height="200">
