@@ -3,14 +3,14 @@
 Para agregar los dispositivos de la red se pueden seguir las siguientes rutas dentro de Cisco Packet Tracer:
 
 * __End Devices > End Devices__
-    * Servidor
-    * Computador portátil
-    * Celular inteligente
-    * Computador de escritorio
+    * Servidor (Server)
+    * Computador portátil (Laptop)
+    * Celular inteligente (Smarthphone)
+    * Computador de escritorio (PC)
 
 * __Network Devices > WAN Emulation__
     * Servidor de internet (PT-Cloud)
-    * Módem de cable
+    * Módem de cable (Cable Modem)
 
 * __Network Devices > Wireless__
     * Router (WRT300N)
@@ -40,39 +40,43 @@ Para configurar el servidor de netflix se deben seguir los siguientes pasos y ru
 ### __Internet cloud__
 
 * __Config > Ethernet6__
-    * Seleccionar: Cable
+    * Seleccionar: _Cable_
 * __Config > Connections__
-    * Agregar (Add) cable
+    * Agregar (Add) la conexión de cable coaxial a ethernet.
 
 ***
 ### __Router__
 * __GUI > Setup__
-    * Static DNS 1: 192.168.2.1
+    * Static DNS 1: _192.168.2.1_
     * > Guardar configuración (Save settings)
 * __Config > interface > Wireless__
-    * SSID: Familia Gonzales
+    * SSID: _Familia Gonzales_
 * __Authentication > WPA2-PSK__
-    * PSK Pass Phrase: Anita123
+    * PSK Pass Phrase: __Anita123__
 * __Config > interface > Internet__
     * Seleccionar: _DHCP_
 
 ***
 ### __PC__
 * __Desktop > IP Configuration__
-    + Elegir: _DHCP_
+    * Seleccionar: _DHCP_
 ***
 ### __Laptop__
 * __Laptop > Physical__
-    * > Apagar la Laptop, retirar el módulo, remplazar el módulo con un WPC300N, encender la Laptop
+  1. Apagar la Laptop
+  2. Retirar la tarjeta NIC
+  3. Instalar el módulo WPC300N
+  4. Encender la Laptop
 * __Desktop > PC Wireless > Connection__
-    * > Seleccionar red, conectar y contraseña
+  1. Seleccionar red _"Familia Gonzales"_
+  2. Conectar y escribir contraseña: __Anita123__
 * __Desktop > IP configuration__
     * Seleccionar: _DHCP_
 ***
-### __SmathPhone__
+### __Smarthphone__
 * __Config > Wireless0__
    * SSID: _Familia Gonzales_
    * Seleccionar: _WPA2-PSK_
-   * PSK-Pass phrase: Anita 123
+   * PSK-Pass phrase: _Anita123_
 * __Desktop > IP configuration__
    * Seleccionar: _DHCP_
