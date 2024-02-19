@@ -3,34 +3,39 @@
 Para agregar los dispositivos de la red se pueden seguir las siguientes rutas dentro de Cisco Packet Tracer:
 
 * __End Devices > End Devices__
-    * Server
-    * Laptop
-    * SmarthPhone
-    * PC
+    * Servidor
+    * Computador portátil
+    * Celular inteligente
+    * Computador de escritorio
 
 * __Network Devices > WAN Emulation__
-    * PT-Cloud
-    * Cable Modem
+    * Servidor de internet (PT-Cloud)
+    * Módem de cable
 
 * __Network Devices > Wireless__
-    * WRT300N (Router)
+    * Router (WRT300N)
 
 ***
-Server
-Desktop > IP configuration
-Check Static
-IPv4 Address: 192.168.2.1
-DNS server: 192.168.2.1
-Services > HTTP
-Check on
-Borrar todos los documentos, cargar todos los documentos de la carpeta comprimida en donde se encuentra toda la página web de Netflix
-Services > DNS  
-Name: Netflix.com
-Address: 192.168.2.1
-Services > DHCP
-Check on
-DNS server: 192.168.2.1
-	Internet cloud
+
+### __Servidor de Netflix__
+
+Para configurar el servidor de netflix se deben seguir los siguientes pasos y rutas cuando se selecciona el servidor en el programa:
+
+* __Desktop > IP configuration__
+    * Seleccionar "Static"
+    * IPv4 Address: _192.168.2.1_
+    * DNS server: _192.168.2.1_
+* __Services > HTTP__
+    * Check on
+    * > Borrar todos los documentos, cargar todos los documentos de la carpeta comprimida en donde se encuentra toda la página web de Netflix
+* __Services > DNS__
+    * Name: Netflix.com
+    * Address: 192.168.2.1
+* __Services > DHCP__
+    * Check on
+    * DNS server: 192.168.2.1
+
+### Internet cloud
 Config > Ethernet6
 Seleccionar cable
 Config > Connections
