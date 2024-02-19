@@ -22,12 +22,12 @@ Para agregar los dispositivos de la red se pueden seguir las siguientes rutas de
 Para configurar el servidor de netflix se deben seguir los siguientes pasos y rutas cuando se selecciona el servidor en el programa:
 
 * __Desktop > IP configuration__
-    * Seleccionar "Static"
+    * Seleccionar _"Static"_
     * IPv4 Address: _192.168.2.1_
     * DNS server: _192.168.2.1_
 * __Services > HTTP__
-    * Check on
-    * > Borrar todos los documentos, cargar todos los documentos de la carpeta comprimida en donde se encuentra toda la página web de Netflix
+    * seleccionar __on__ en HTTP y HTTPS
+    * > Se debe borrar todos los documentos que estan allí por default (index.html, helloworld.html,...) y cargar todos los documentos de plantilla de netflix
 * __Services > DNS__
     * Name: Netflix.com
     * Address: 192.168.2.1
