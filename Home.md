@@ -1,4 +1,4 @@
-# __Laboratorio de redes y comunicación__
+# __Laboratorio # 1 - Redes y comunicación de datos__
 
 ***
 
