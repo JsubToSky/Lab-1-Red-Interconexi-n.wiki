@@ -9,7 +9,7 @@ Para agregar los dispositivos de la red se pueden seguir las siguientes rutas de
     * Computador de escritorio (PC)
 
 * __Network Devices > WAN Emulation__
-    * Servidor de internet (PT-Cloud)
+    * Proveedor de internet (PT-Cloud)
     * Módem de cable (Cable Modem)
 
 * __Network Devices > Wireless__
@@ -37,7 +37,7 @@ Para configurar el servidor de netflix se deben seguir los siguientes pasos y ru
     * DNS server: _192.168.2.1_
 
 ***
-### __Internet cloud__
+### __Proveedor de Internet__
 
 * __Config > Ethernet6__
     * Seleccionar: _Cable_
