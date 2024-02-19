@@ -16,7 +16,7 @@ Teniendo en cuenta el contexto presentado en clase, los temas vistos hasta el mo
 
 * __Reto:__
 
-    * ¿Cómo permitir a Anita Gonzalez y sus familiares naveguen por la página Web <https://netflix.com>, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos?
+    * ¿Cómo permitir a Anita Gonzalez y sus familiares naveguen por la página web <u>__netflix.com__</u>, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos?
 
 * __Entregables:__
 
