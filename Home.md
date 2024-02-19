@@ -36,4 +36,4 @@ Al finalizar el laboratorio se pedirá:
 ### 6. [Archivos y programas para descargar](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Archivos-y-programas-para-descargar)
 
 Referencias
-Cisco Networking Academy. (2019). Packet Tracer – Create a Simple Network Using Packet Tracer. [https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/473013/1/2-1-1-5-pt-create-a-simple-network-using-packet-tracer](https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/473013/1/2-1-1-5-pt-create-a-simple-network-using-packet-tracer)
+Cisco Networking Academy. (2019). Packet Tracer – Create a Simple Network Using Packet Tracer. [2.1.1.5 Packet Tracer - Create a Simple Network Using Packet Tracer.pdf](https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/473013/1/2-1-1-5-pt-create-a-simple-network-using-packet-tracer)
