@@ -38,5 +38,3 @@ Al finalizar el laboratorio se pedirá:
 ## Referencias
 
 > Cisco Networking Academy. (2019). _"Packet Tracer – Create a Simple Network Using Packet Tracer"_. [2.1.1.5 Packet Tracer - Create a Simple Network Using Packet Tracer.pdf](https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/473013/1/2-1-1-5-pt-create-a-simple-network-using-packet-tracer)
-
-> Cisco Networking Academy. (2019). _"Packet Tracer – Create a Simple Network Using Packet Tracer"_. [2.1.1.5 Packet Tracer - Create a Simple Network Using Packet Tracer.pdf](https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/473013/1/2-1-1-5-pt-create-a-simple-network-using-packet-tracer)
