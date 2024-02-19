@@ -9,19 +9,6 @@
 
 
 ### 1. [Contexto](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Contexto#contexto)
-
-Teniendo en cuenta el contexto presentado en clase, los temas vistos hasta el momento y las actividades de refuerzo, se resolvió el siguiente reto dentro del equipo de trabajo:
-
-* __Reto:__
-
-    * ¿Cómo permitir a Anita Gonzalez y sus familiares naveguen por la página web <u>__netflix.com__</u>, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos?
-
-* __Entregables:__
-
-    * Presentar y sustentar el funcionamiento de su solución planteada al reto propuesto en Cisco Packet Tracer por medio de un video.
-    * Elaborar una documentación en una Wiki, donde se documente todo el desarrollo de su solución (elementos de red, tipos de redes, topologías, arquitecturas, servicios, modelos, protocolos, etc.).
-
-
 ### 2. [Archivos y programas para descargar](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Archivos-y-programas-para-descargar)
 ### 3. [Planteamiento solución](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Planteamiento-soluci%C3%B3n)
 ### 4. [Montaje de la red](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Montaje-de-la-red)
