@@ -1,6 +1,6 @@
 # __Retos y recomendaciones__
 
-Durante el desarrollo del laboratorio se enfrento a distintos retos debido a la inexperiencia y primer encuentro con el Software the Packet Tracer. Principalmente lo siguiente:
+Durante el desarrollo del laboratorio se enfrento a distintos retos debido a la inexperiencia y primer encuentro con el Software de Packet Tracer. Principalmente lo siguiente:
 
 * __Manejo de IP's estáticas__
   * El direccionamiento estático requerido por la red para una conexión de cliente a servidor inicialmente fue confusa ya que veníamos de familiarizarnos con el protocolo DHCP en las conexiones comunes de aparatos en un red local (LAN) de casa
