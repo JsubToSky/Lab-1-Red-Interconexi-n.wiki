@@ -36,37 +36,43 @@ Para configurar el servidor de netflix se deben seguir los siguientes pasos y ru
     * Seleccionar: __ON__
     * DNS server: _192.168.2.1_
 
-### Internet cloud
-Config > Ethernet6
-Seleccionar cable
-Config > Connections
-	Add cable
-	Router
-GUI > Setup
-Static DNS 1: 192.168.2.1
-Save settings
-Config > interface > Wireless
-SSID: Familia Gonzales
-Authentication > WPA2-PSK
-PSK Pass Phrase: Anita123
-Config > interface > Internet
-Seleccionar DHCP
-	PC
-Desktop > IP Configuration
-Elegir DHCP
-	Laptop
-Laptop > Physical
-Apagar la Laptop, retirar el módulo, remplazar el módulo con un WPC300N, encender la Laptop
-Desktop > PC Wireless > Connection
-Seleccionar red, conectar y contraseña
-Desktop > IP configuration
-Seleccionar DHCP
-	SmathPhone
-Config > Wireless0
-SSID: Familia Gonzales
-Seleccionar WPA2-PSK
-PSK-Pass phrase: Anita 123
-Desktop > IP configuration
-Seleccionar DHCP
-La conexión entre en Cable Modem y la PT-Cloud se hace por cable coaxial, la conexión entre Laptop y Smartphone con el Router es inalámbrica, todo lo demás se conecta por el Copper Straight Through cable.
+***
+### __Internet cloud__
 
+* __Config > Ethernet6__
+    * Seleccionar: Cable
+* __Config > Connections__
+    * Agregar (Add) cable
+
+***
+### __Router__
+* __GUI > Setup__
+    * Static DNS 1: 192.168.2.1
+    * > Guardar configuración (Save settings)
+* __Config > interface > Wireless__
+    * SSID: Familia Gonzales
+* __Authentication > WPA2-PSK__
+    * PSK Pass Phrase: Anita123
+* __Config > interface > Internet__
+    * Seleccionar: _DHCP_
+
+***
+### __PC__
+* __Desktop > IP Configuration__
+    + Elegir: _DHCP_
+***
+### __Laptop__
+* __Laptop > Physical__
+    * > Apagar la Laptop, retirar el módulo, remplazar el módulo con un WPC300N, encender la Laptop
+* __Desktop > PC Wireless > Connection__
+    * > Seleccionar red, conectar y contraseña
+* __Desktop > IP configuration__
+    * Seleccionar: _DHCP_
+***
+### __SmathPhone__
+* __Config > Wireless0__
+   * SSID: _Familia Gonzales_
+   * Seleccionar: _WPA2-PSK_
+   * PSK-Pass phrase: Anita 123
+* __Desktop > IP configuration__
+   * Seleccionar: _DHCP_
