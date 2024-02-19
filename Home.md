@@ -24,8 +24,8 @@ Teniendo en cuenta el contexto presentado en clase, los temas vistos hasta el mo
     * Elaborar una documentación en una Wiki, donde se documente todo el desarrollo de su solución (elementos de red, tipos de redes, topologías, arquitecturas, servicios, modelos, protocolos, etc.).
 
 
-### 2. [Planteamiento solución](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Planteamiento-soluci%C3%B3n)
-### 3. [Archivos y programas para descargar](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Archivos-y-programas-para-descargar)
+### 2. [Archivos y programas para descargar](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Archivos-y-programas-para-descargar)
+### 3. [Planteamiento solución](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Planteamiento-soluci%C3%B3n)
 ### 4. [Montaje de la red](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Montaje-de-la-red)
 ### 5. [Funcionamiento de la red](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Funcionamiento-de-la-red)
 ### 6. [Retos y recomendaciones](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Retos-y-recomendaciones)
