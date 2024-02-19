@@ -1,7 +1,3 @@
-# __Laboratorio # 1 - Redes y comunicación de datos__
-
-***
-
 ### __Integrantes:__
 * Axel Ariza Pulido
 * David Sastre
