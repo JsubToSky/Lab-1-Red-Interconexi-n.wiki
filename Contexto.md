@@ -1,2 +1,10 @@
-# __Contexto__
-se busca...
+Teniendo en cuenta el contexto presentado en clase, los temas vistos hasta el momento y las actividades de refuerzo, se resolvió el siguiente reto dentro del equipo de trabajo:
+
+* __Reto:__
+
+    * ¿Cómo permitir a Anita Gonzalez y sus familiares naveguen por la página web <u>__netflix.com__</u>, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos?
+
+* __Entregables:__
+
+    * Presentar y sustentar el funcionamiento de su solución planteada al reto propuesto en Cisco Packet Tracer por medio de un video.
+    * Elaborar una documentación en una Wiki, donde se documente todo el desarrollo de su solución (elementos de red, tipos de redes, topologías, arquitecturas, servicios, modelos, protocolos, etc.).
