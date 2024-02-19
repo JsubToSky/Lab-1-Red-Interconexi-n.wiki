@@ -1,4 +1,4 @@
-# Problemáticas encontradas durante el laboratorio
+## Problemáticas encontradas durante el laboratorio
 
 Durante el desarrollo del laboratorio se enfrento a distintos retos debido a la inexperiencia y primer encuentro con el Software de Packet Tracer. Principalmente lo siguiente:
 
@@ -14,6 +14,6 @@ Durante el desarrollo del laboratorio se enfrento a distintos retos debido a la 
 * __Modificación de HTML personalizado dentro del servidor__
   * La importación de una página HTML externa fue más que todo una sorprendente posibilidad que desconocíamos del Packet Tracer que aumento el realismo y funcionalidad practica de visualización de funcionamiento de la red
 
-# Recomendaciones
+## Recomendaciones
 
 Como recomendación futura se sugiere el diseño de las redes locales individuales hasta su conexión exitosa y después realizar las conexiones entre ellas con comprobaciones que nos aseguren de su funcionamiento como el 'ipconfig' de los dispositivos y el 'ping' de señales con el servidor
