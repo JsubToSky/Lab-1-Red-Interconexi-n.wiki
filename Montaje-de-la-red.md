@@ -1,4 +1,7 @@
-## Agregar los dispositivos de la topología
+## Dispositivos de la topología
+
+Para agregar los dispositivos de la red se pueden seguir las siguientes rutas dentro de Cisco Packet Tracer:
+
 * __End Devices > End Devices__
     * Server
     * Laptop
@@ -7,10 +10,10 @@
 
 * __Network Devices > WAN Emulation__
     * PT-Cloud
-    *Cable Modem
+    * Cable Modem
 
 * __Network Devices > Wireless__
-    * WRT300N
+    * WRT300N (Router)
 
 ***
 Server
