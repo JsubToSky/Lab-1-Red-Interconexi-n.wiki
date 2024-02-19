@@ -8,25 +8,25 @@
 ***
 
 
-### 1. [Contexto](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Contexto#contexto)
+## 1. [Contexto](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Contexto#contexto)
 Descripción de las instrucciones, objetivos y planteamiento general del reto del laboratorio # 1.
 
-### 2. [Archivos y programas para descargar](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Archivos-y-programas-para-descargar)
+## 2. [Archivos y programas para descargar](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Archivos-y-programas-para-descargar)
 Acceso a las páginas y archivos pertinentes para ver el resultado de la práctica o para replicar el paso a paso de esta.
 
-### 3. [Planteamiento solución](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Planteamiento-soluci%C3%B3n)
+## 3. [Planteamiento solución](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Planteamiento-soluci%C3%B3n)
 Descripción de la propuesta que permite solucionar el reto, incluyendo la topología usada y las distribución física de la red.
 
-### 4. [Montaje de la red](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Montaje-de-la-red)
+## 4. [Montaje de la red](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Montaje-de-la-red)
 Guía para realizar la construcción paso a paso de la red propuesta y la configuración y conexión de todos los dispositivos involucrados.
 
-### 5. [Funcionamiento de la red](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Funcionamiento-de-la-red)
+## 5. [Funcionamiento de la red](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Funcionamiento-de-la-red)
 Demostración de los resultados y funcionamiento de la red en los dispositivos.
 
-### 6. [Retos y recomendaciones](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Retos-y-recomendaciones)
+## 6. [Retos y recomendaciones](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/wiki/Retos-y-recomendaciones)
 Dificultades encontradas y sus soluciones, además de sugerencias para aplicar en este laboratorio.
 
-### 7. __Video__
+## 7. __Video__
 Video resumen del laboratorio: [Video_Lab_1](https://youtube.com)
 
 ***
