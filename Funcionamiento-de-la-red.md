@@ -1,11 +1,13 @@
-Una vez que la red ya se encuentre configurada y conectada, se podrá hacer uso de la misma para que desde el buscador de cualquier dispositivo en la red de area local de Anita pueda acceder a la página guardada en el servidor de Netflix. Para acceder al buscador, solo es necesario seleccionar el dispositivo entrar en la pestaña que dice Desktop, desde allí aparecen varias aplicaciones, dentro de la cual se encuentra la de Web Browser
+## 1.
+Una vez que la red ya se encuentre configurada y conectada, se podrá hacer uso de la misma para que desde el buscador de cualquier dispositivo en la red de area local de Anita pueda acceder a la página guardada en el servidor de Netflix. Para acceder al buscador, solo es necesario seleccionar el dispositivo entrar en la pestaña que dice Desktop, desde allí aparecen varias aplicaciones, dentro de la cual se encuentra la de Web Browser.
 
-* ![PC DISPLAY](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/assets/150860096/047e4edf-2b84-4a6a-b9d6-9eee2246a8b2)
+[IMG]
 
-  * ![BLANK](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/blob/main/img%20wiki/blank.jpeg)
+## 2.
+Despues de entrar al navegador Anita, o cualquiera de sus familiares deben ingresar a la dirección web de netflix.com
 
-    * ![MAIN](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/blob/main/img%20wiki/main.jpeg)
+<img src="https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/raw/main/img%20wiki/blank.jpeg" alt="BLANK" width="300" height="200">
+<img src="https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/raw/main/img%20wiki/main.jpeg" alt="MAIN" width="300" height="200">
+<img src="https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/raw/main/img%20wiki/profiles.jpeg" alt="PROFILES" width="300" height="200">
+<img src="https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/raw/main/img%20wiki/movies.jpeg" alt="MOVIES" width="300" height="200">
 
-      * ![PROFILES](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/blob/main/img%20wiki/profiles.jpeg)
-
-***** ![MOVIES](https://github.com/JsubToSky/Lab-1-Red-Interconexi-n/blob/main/img%20wiki/movies.jpeg)
