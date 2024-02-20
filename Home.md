@@ -27,7 +27,7 @@
 > Dificultades encontradas y sus soluciones, además de sugerencias para aplicar en este laboratorio.
 
 ## 7. __Video__
-> Video resumen del laboratorio: [Video_Lab_1](https://youtube.com)
+> Video resumen del laboratorio: [Video_Lab_1](https://youtu.be/_qfM7VfAtZE)
 
 ***
 ## Referencias
