@@ -67,7 +67,7 @@ Para configurar cada uno de los ateriores dispositivos se deben seguir los sigui
 * __Desktop > IP Configuration__
     * Seleccionar: _DHCP_
 
-> Se conecta por un puerto del router de ethernet con cable de cobre
+> Se conecta a un puerto del router de ethernet con cable de cobre
 
 ***
 ### __Laptop__
