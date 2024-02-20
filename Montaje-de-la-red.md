@@ -36,6 +36,8 @@ Para configurar cada uno de los ateriores dispositivos se deben seguir los sigui
     * Seleccionar: __ON__
     * DNS server: _192.168.2.1_
 
+> Este se conecta por cable de cobre al servidor de internet
+
 ***
 ### __Proveedor de Internet__
 
@@ -43,6 +45,8 @@ Para configurar cada uno de los ateriores dispositivos se deben seguir los sigui
     * Seleccionar: _Cable_
 * __Config > Connections__
     * Agregar (Add) la conexión de cable coaxial a ethernet.
+
+> Se conecta por cable coaxial hasta el módem cableado
 
 ***
 ### __Router__
@@ -56,10 +60,15 @@ Para configurar cada uno de los ateriores dispositivos se deben seguir los sigui
 * __Config > interface > Internet__
     * Seleccionar: _DHCP_
 
+> Conecta al módem por el puerto de internet con cable de cobre
+
 ***
 ### __PC__
 * __Desktop > IP Configuration__
     * Seleccionar: _DHCP_
+
+> Se conecta por un puerto del router de ethernet con cable de cobre
+
 ***
 ### __Laptop__
 * __Laptop > Physical__
@@ -72,6 +81,9 @@ Para configurar cada uno de los ateriores dispositivos se deben seguir los sigui
   2. Conectar y escribir contraseña: __Anita123__
 * __Desktop > IP configuration__
     * Seleccionar: _DHCP_
+
+> La conexión es vía Wi-Fi, es decir, inalámbrica
+
 ***
 ### __Smarthphone__
 * __Config > Wireless0__
@@ -80,3 +92,5 @@ Para configurar cada uno de los ateriores dispositivos se deben seguir los sigui
    * PSK-Pass phrase: _Anita123_
 * __Desktop > IP configuration__
    * Seleccionar: _DHCP_
+
+> La conexión es vía Wi-Fi, es decir, inalámbrica
